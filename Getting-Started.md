@@ -54,7 +54,7 @@ To add the pure grid version, add this snippet instead:
 
 </div>
 
-  [Getting Started]: ../docs
-  [Classes and Terms]: docs/classes-and-terms
-  [Grid Setup]: ../docs/grid-setup
-  [Customization]: ../docs/customization
+  [Getting Started]: https://hypercss.glitch.me/docs
+  [Classes and Terms]: https://hypercss.glitch.me/docs/classes-and-terms
+  [Grid Setup]: https://hypercss.glitch.me/docs/grid-setup
+  [Customization]:  https://hypercss.glitch.me/docs/customization
